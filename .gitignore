@@ -1,3 +1,5 @@
 bin
 .svn
 obj
+config.bat
+node_modules
