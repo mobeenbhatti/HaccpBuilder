@@ -26,6 +26,7 @@ See config.py for configuration settings
 
 """
 
+import utils.session
 from connector import FCKeditorConnector
 from upload import FCKeditorQuickUpload
 
